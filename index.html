@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Souleymane — Designer Graphique Junior | Logos, Branding, Affiches</title>
+  <meta name="description" content="Souleymane — Designer Graphique Junior freelance. Logos, branding, affiches et web UI. Disponibilité FR/EN. Demandez un devis pour votre projet." />
+  <link rel="canonical" href="https://votre-domaine-ou-profil.example/" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Souleymane — Designer Graphique Junior | Logos, Branding, Affiches" />
+  <meta property="og:description" content="Designer Graphique Junior freelance : logos, identité visuelle, affiches. Disponible FR/EN. Voir portfolio et demander un devis." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://votre-domaine-ou-profil.example/" />
+  <meta property="og:image" content="https://votre-domaine-ou-profil.example/preview.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Structured data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Souleymane",
+    "jobTitle":"Designer Graphique Junior — Freelance",
+    "description":"Designer graphique junior freelance spécialisé en logos, branding, affiches et interfaces web. Outils : Photoshop, Illustrator, InDesign, Figma.",
+    "url":"https://votre-domaine-ou-profil.example/",
+    "sameAs":["https://www.comeup.example/yourprofile","https://www.upwork.com/freelancers/~yourprofile","https://www.linkedin.com/in/yourprofile"]
+  }
+  </script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#111111;
+      --muted:#666;
+      --accent:#0b6ef6; /* professional blue */
+      --radius:14px;
+      --maxwidth:1100px;
+      --gap:18px;
+    }
+    html,body{height:100%;}
+    body{
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:24px;
+    }
+    .wrap{max-width:var(--maxwidth);margin:0 auto;}
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-bottom:20px;
+    }
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{
+      width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0a4bd0);
+      display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;
+    }
+    .title small{display:block;font-size:12px;color:var(--muted)}
+    nav{display:flex;gap:10px;align-items:center}
+    .btn{
+      display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid transparent;text-decoration:none;font-weight:600;
+    }
+    .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(11,110,246,0.12)}
+    .btn-ghost{background:transparent;color:var(--text);border:1px solid #e6e6e6}
+    /* Hero */
+    .hero{
+      display:grid;grid-template-columns:1fr;gap:18px;align-items:center;margin-bottom:28px;
+    }
+    .hero-left h1{margin:0;font-size:26px}
+    .hero-sub{color:var(--muted);margin-top:6px}
+    /* Slider (simple) */
+    .hero-media{width:100%;height:220px;border-radius:12px;overflow:hidden;background:#f6f8fb;display:flex;align-items:center;justify-content:center}
+    .slide{min-width:100%;height:100%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:transform .6s ease}
+    .slider-track{display:flex;width:300%;height:100%;transition:transform .6s ease}
+    .slide img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+    .slide img:hover{transform:scale(1.03)}
+    .slider-controls{display:flex;gap:8px;justify-content:center;margin-top:8px}
+    .dot{width:10px;height:10px;border-radius:50%;background:#e6e6e6;cursor:pointer}
+    .dot.active{background:var(--accent)}
+    /* Sections */
+    section{margin-bottom:30px}
+    h2{font-size:18px;margin:0 0 12px 0}
+    p.lead{color:var(--muted);margin:0 0 6px 0}
+    /* About */
+    .about{display:flex;flex-direction:column;gap:12px}
+    /* Portfolio */
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    .filters button{padding:8px 10px;border-radius:10px;border:1px solid #eee;background:transparent;cursor:pointer}
+    .filters button.active{background:var(--accent);color:white}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
+    @media(min-width:860px){ .hero{grid-template-columns:1fr 420px} .grid{grid-template-columns:repeat(3,1fr)} body{padding:34px} }
+    @media(min-width:1200px){ .grid{grid-template-columns:repeat(4,1fr)} }
+    .card{border-radius:12px;overflow:hidden;border:1px solid #f0f0f0;background:white;cursor:pointer;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+    .card:hover{transform:translateY(-6px);box-shadow:0 8px 28px rgba(16,24,40,0.06)}
+    .card img{width:100%;height:160px;object-fit:cover;display:block;transition:transform .4s ease}
+    .card .meta{padding:12px}
+    .tag{display:inline-block;font-size:12px;padding:6px 8px;border-radius:999px;background:#f4f7ff;color:var(--accent);margin-bottom:8px}
+    .project-title{font-weight:600;margin-bottom:6px}
+    /* Services */
+    .services{display:grid;grid-template-columns:1fr;gap:12px}
+    .service{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;border:1px solid #f0f0f0}
+    .svc-icon{width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#f7fbff}
+    /* Testimonials */
+    .testimonial{padding:14px;border-radius:12px;border:1px solid #f0f0f0}
+    /* Contact */
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e8e8e8;font-size:14px}
+    button[type="submit"]{padding:10px;border-radius:8px;background:var(--accent);color:white;border:none;font-weight:600}
+    /* Footer */
+    footer{padding:18px 0;color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:8px}
+    /* overlay modal */
+    .overlay{position:fixed;inset:0;background:rgba(3,6,18,0.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+    .overlay.show{display:flex}
+    .modal{background:white;border-radius:12px;max-width:960px;width:100%;max-height:90vh;overflow:auto;padding:18px}
+    .modal .media{height:320px;border-radius:10px;overflow:hidden;background:#f6f8fb;display:flex;align-items:center}
+    .modal .carousel{display:flex;gap:8px;padding:8px;overflow:auto}
+    .modal .carousel img{height:120px;border-radius:8px;object-fit:cover;cursor:pointer}
+    /* reveal animation */
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.visible{opacity:1;transform:none}
+    /* tiny helpers */
+    .muted{color:var(--muted);font-size:13px}
+    .row{display:flex;gap:12px;align-items:center}
+    a.link{color:var(--accent);text-decoration:none}
+    .socials a{margin-right:8px}
+    /* share */
+    .share{display:flex;gap:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="reveal">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">SD</div>
+        <div class="title">
+          <strong>Souleymane</strong>
+          <small>Designer Graphique Junior — Freelance</small>
+        </div>
+      </div>
+      <nav>
+        <a class="btn btn-primary" href="https://www.comeup.example/yourprofile" target="_blank" rel="noopener" id="cta-comeup">Voir mon profil ComeUp</a>
+        <a class="btn btn-ghost" href="#contact">Me contacter</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left reveal">
+        <h1>Design réfléchi. Résultats mesurables.</h1>
+        <p class="hero-sub">Je crée des logos, des identités visuelles et des affiches qui donnent confiance et convertissent. Outils : Photoshop, Illustrator, InDesign, Figma.</p>
+        <div style="margin-top:12px" class="row">
+          <a class="btn btn-primary" href="#portfolio">Voir mes projets</a>
+          <a class="btn btn-ghost" href="#services">Services & prix</a>
+        </div>
+      </div>
+
+      <div class="hero-media reveal" aria-hidden="false">
+        <!-- Simple slider with 3 demo slides (replace images with vos webp/jpg) -->
+        <div id="slider" class="slider-track" style="transform:translateX(0%)">
+          <div class="slide" aria-hidden="false">
+            <!-- Use picture for webp fallback -->
+            <picture>
+              <source srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA" type="image/webp">
+              <img data-alt="Logo — exemple project A" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'><rect width='100%' height='100%' fill='%23f3f7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%230b6ef6' font-size='32' font-family='Arial'>Projet A — Logo & Branding (démo)</text></svg>" alt="Projet A — Logo & Branding (démo)" loading="lazy">
+            </picture>
+          </div>
+          <div class="slide" aria-hidden="true">
+            <picture>
+              <source srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA" type="image/webp">
+              <img data-alt="Affiche — exemple project B" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'><rect width='100%' height='100%' fill='%23fff7f3'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ff6b3d' font-size='32' font-family='Arial'>Projet B — Affiche (démo)</text></svg>" alt="Projet B — Affiche (démo)" loading="lazy">
+            </picture>
+          </div>
+          <div class="slide" aria-hidden="true">
+            <picture>
+              <source srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA" type="image/webp">
+              <img data-alt="Web UI — exemple project C" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'><rect width='100%' height='100%' fill='%23f4fff7'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%2305c46b' font-size='32' font-family='Arial'>Projet C — Web UI (démo)</text></svg>" alt="Projet C — Web UI (démo)" loading="lazy">
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls reveal">
+        <div class="dot active" data-index="0" aria-label="Slide 1"></div>
+        <div class="dot" data-index="1" aria-label="Slide 2"></div>
+        <div class="dot" data-index="2" aria-label="Slide 3"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about reveal" aria-labelledby="about-title">
+      <h2 id="about-title">À propos</h2>
+      <p class="lead">Designer graphique junior basé en France/Sénégal. J'aide les startups et petites entreprises à communiquer clairement via des identités visuelles fortes et cohérentes. 2+ ans de projets étudiants & freelance.</p>
+      <p>Outils : Photoshop, Illustrator, InDesign, Figma.</p>
+      <div><a class="btn btn-ghost" href="cv-souleymane.pdf" download>🡇 Télécharger CV (demo)</a></div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="reveal" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title">Projets / Portfolio</h2>
+      <div class="filters" role="tablist" aria-label="Filtres de portfolio">
+        <button class="active" data-filter="all">Tous</button>
+        <button data-filter="Logo">Logo</button>
+        <button data-filter="Affiche">Affiche</button>
+        <button data-filter="Branding">Branding</button>
+        <button data-filter="Web UI">Web UI</button>
+      </div>
+
+      <div class="grid" id="projects">
+        <!-- Demo Project Card -->
+        <article class="card reveal" tabindex="0" data-type="Logo" data-id="p1" aria-labelledby="p1-title">
+          <picture>
+            <source type="image/webp" srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23f3f7ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%230b6ef6' font-size='20' font-family='Arial'>Logo — BrandX (démo)</text></svg>"
+                 alt="Logo — BrandX (démo)" loading="lazy">
+          </picture>
+          <div class="meta">
+            <div class="tag">Logo</div>
+            <div id="p1-title" class="project-title">BrandX — Logo</div>
+            <div class="muted">Brief concis : Création d'un logo moderne pour startup fintech. Outils : Illustrator. Durée : 5 jours.</div>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0" data-type="Affiche" data-id="p2">
+          <picture>
+            <source type="image/webp" srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23fff7f3'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23ff6b3d' font-size='20' font-family='Arial'>Affiche — Festival (démo)</text></svg>"
+                 alt="Affiche — Festival (démo)" loading="lazy">
+          </picture>
+          <div class="meta">
+            <div class="tag">Affiche</div>
+            <div class="project-title">Festival — Affiche</div>
+            <div class="muted">Brief : Affiche promotionnelle pour événement local. Outils : Photoshop. Durée : 3 jours.</div>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0" data-type="Branding" data-id="p3">
+          <picture>
+            <source type="image/webp" srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23f4fff7'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%2305c46b' font-size='20' font-family='Arial'>Branding — Café (démo)</text></svg>"
+                 alt="Branding — Café (démo)" loading="lazy">
+          </picture>
+          <div class="meta">
+            <div class="tag">Branding</div>
+            <div class="project-title">Café Local — Identité</div>
+            <div class="muted">Brief : Pack branding (logo, cartes, & packaging). Outils : Illustrator, InDesign. Durée : 10 jours.</div>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0" data-type="Web UI" data-id="p4">
+          <picture>
+            <source type="image/webp" srcset="data:image/webp;base64,UklGRiIAAABXRUJQVlA4WAoAAAAQAAAAAA">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='100%' height='100%' fill='%23f6f8fb'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%230b6ef6' font-size='20' font-family='Arial'>Web UI — App (démo)</text></svg>"
+                 alt="Web UI — App (démo)" loading="lazy">
+          </picture>
+          <div class="meta">
+            <div class="tag">Web UI</div>
+            <div class="project-title">AppX — UI Design</div>
+            <div class="muted">Brief : Design d'écrans pour application mobile. Outils : Figma. Durée : 7 jours.</div>
+          </div>
+        </article>
+
+        <!-- add more cards as needed (you can duplicate structure) -->
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="reveal">
+      <h2>Services & mini-prix indicatifs</h2>
+      <div class="services">
+        <div class="service">
+          <div class="svc-icon" aria-hidden="true">🎨</div>
+          <div>
+            <div style="font-weight:600">Logo — Basic</div>
+            <div class="muted">1 proposition • 2 révisions • Temps : 3–5 jours</div>
+            <div style="margin-top:6px;font-weight:700">€80</div>
+          </div>
+        </div>
+
+        <div class="service">
+          <div class="svc-icon" aria-hidden="true">📦</div>
+          <div>
+            <div style="font-weight:600">Pack Branding</div>
+            <div class="muted">Logo + palette + 2 templates • 5 révisions • Temps : 10–14 jours</div>
+            <div style="margin-top:6px;font-weight:700">€320</div>
+          </div>
+        </div>
+
+        <div class="service">
+          <div class="svc-icon" aria-hidden="true">📣</div>
+          <div>
+            <div style="font-weight:600">Affiche / Flyer</div>
+            <div class="muted">Design prêt pour impression • 2 révisions • Temps : 3–5 jours</div>
+            <div style="margin-top:6px;font-weight:700">€60</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="reveal">
+      <h2>Témoignages</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:12px">
+        <div class="testimonial">
+          <strong>Amélie Dupont — Fondatrice</strong>
+          <p class="muted">"Souleymane a transformé notre identité visuelle : clair, rapide et professionel. Résultat : +25% d'engagement."</p>
+        </div>
+        <div class="testimonial">
+          <strong>Lucas Martin — Responsable marketing</strong>
+          <p class="muted">"Design moderne et livraison dans les temps. Communication fluide en FR/EN."</p>
+        </div>
+        <div class="testimonial">
+          <strong>Sara Ndiaye — Gérant</strong>
+          <p class="muted">"Excellent rapport qualité/prix. Recommandé pour petites structures."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="lead">Disponible : Immédiatement / Langues : Français, English</p>
+      <form id="contact-form" action="#" onsubmit="handleSubmit(event)" aria-label="Formulaire de contact">
+        <input id="name" name="name" type="text" placeholder="Votre nom" required>
+        <input id="email" name="email" type="email" placeholder="Votre email" required>
+        <textarea id="message" name="message" placeholder="Décrivez brièvement votre projet" rows="4" required></textarea>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button type="submit">Demander un devis</button>
+          <a class="btn btn-ghost" href="https://wa.me/221XXXXXXXXX?text=Bonjour%20Souleymane%2C%20je%20souhaite%20discuter%20d'un%20projet" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </form>
+
+      <div style="margin-top:10px" class="row">
+        <div class="socials">
+          <a href="https://www.comeup.example/yourprofile" target="_blank" rel="noopener">ComeUp</a> •
+          <a href="https://www.upwork.com/freelancers/~yourprofile" target="_blank" rel="noopener">Upwork</a> •
+          <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="reveal">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <span id="year"></span> Souleymane — Designer Graphique Junior</div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <a class="link" href="/privacy.html">Politique de confidentialité</a>
+          <a class="link" href="https://www.comeup.example/yourprofile" target="_blank" rel="noopener">ComeUp</a>
+          <a class="link" href="https://www.upwork.com/freelancers/~yourprofile" target="_blank" rel="noopener">Upwork</a>
+        </div>
+      </div>
+
+      <div style="margin-top:8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div class="muted">Site minimaliste — optimisé SEO & performance (images lazy-load & webp)</div>
+        <div class="share">
+          <button class="btn-ghost" id="shareBtn">Partager</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Overlay modal for project details -->
+  <div id="overlay" class="overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <button aria-label="Fermer" onclick="closeModal()" style="float:right;border:none;background:transparent;font-size:18px;cursor:pointer">✕</button>
+      <div id="modal-content">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Basic utilities & initial state
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Slider logic
+    (function(){
+      const track = document.getElementById('slider');
+      const dots = Array.from(document.querySelectorAll('.dot'));
+      let idx = 0, total = dots.length;
+      function go(i){
+        idx = (i + total) % total;
+        track.style.transform = 'translateX(' + (-idx*100) + '%)';
+        dots.forEach(d=>d.classList.remove('active'));
+        dots[idx].classList.add('active');
+      }
+      dots.forEach(d=>d.addEventListener('click', ()=>go(Number(d.dataset.index))));
+      // simple autoplay
+      let autoplay = setInterval(()=>go(idx+1), 4500);
+      // pause on hover
+      track.parentElement.addEventListener('mouseenter', ()=>clearInterval(autoplay));
+      track.parentElement.addEventListener('mouseleave', ()=>autoplay = setInterval(()=>go(idx+1), 4500));
+    })();
+
+    // Reveal on scroll (IntersectionObserver)
+    (function(){
+      const obs = new IntersectionObserver((entries)=> {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, {threshold:0.12});
+      document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+    })();
+
+    // Portfolio filters
+    (function(){
+      const buttons = document.querySelectorAll('.filters button');
+      const cards = document.querySelectorAll('#projects .card');
+      buttons.forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+          buttons.forEach(b=>b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.filter;
+          cards.forEach(c=>{
+            if(f === 'all' || c.dataset.type === f){
+              c.style.display = '';
+            } else {
+              c.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // card click => open modal with details (demo content, replace with real data)
+      cards.forEach(card=>{
+        card.addEventListener('click', ()=> openModal(card.dataset.id));
+        card.addEventListener('keydown', (e)=>{ if(e.key === 'Enter') openModal(card.dataset.id); });
+      });
+    })();
+
+    // Modal content (demo)
+    function openModal(id){
+      const overlay = document.getElementById('overlay');
+      const content = document.getElementById('modal-content');
+      // Demo mapping - replace with dynamic fetch or data attributes in production
+      const data = {
+        p1: {
+          title:'BrandX — Logo',
+          images: [
+            {src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600"><rect width="100%" height="100%" fill="%23f3f7ff"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%230b6ef6" font-size="26">BrandX — Logo (1)</text></svg>', alt:'BrandX logo 1'},
+            {src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600"><rect width="100%" height="100%" fill="%23ffffff"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%230b6ef6" font-size="26">BrandX — Logo (2)</text></svg>', alt:'BrandX logo 2'}
+          ],
+          brief:'Création d\'un logo moderne pour startup fintech. Objectif : confiance & conversion.',
+          solution:'Recherche de 3 pistes créatives, déclinaison couleurs & guide d\'utilisation. Fourniture des fichiers vectoriels (.ai, .svg) et PNG export.',
+          tools:'Illustrator, Photoshop',
+          duration:'5 jours'
+        },
+        p2: {
+          title:'Festival — Affiche',
+          images:[
+            {src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700"><rect width="100%" height="100%" fill="%23fff7f3"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%23ff6b3d" font-size="26">Affiche Festival (1)</text></svg>', alt:'Affiche festival'}
+          ],
+          brief:'Affiche événementielle visant 500 participants.',
+          solution:'Visuels percutants, hiérarchie lisible et fichiers print-ready.',
+          tools:'Photoshop, InDesign',
+          duration:'3 jours'
+        },
+        p3: {
+          title:'Café Local — Identité',
+          images:[
+            {src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700"><rect width="100%" height="100%" fill="%23f4fff7"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%2305c46b" font-size="26">Branding Café (1)</text></svg>', alt:'Branding café'}
+          ],
+          brief:'Pack complet identité visuelle pour boutique locale.',
+          solution:'Logo, packaging, cartes visite et charte graphique simple.',
+          tools:'Illustrator, InDesign',
+          duration:'10 jours'
+        },
+        p4: {
+          title:'AppX — UI Design',
+          images:[
+            {src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700"><rect width="100%" height="100%" fill="%23f6f8fb"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%230b6ef6" font-size="26">AppX UI (1)</text></svg>', alt:'UI app'}
+          ],
+          brief:'Design d\'écrans pour application mobile orientée réservation.',
+          solution:'Prototype Figma + kit UI réutilisable pour dev, handoff prêt.',
+          tools:'Figma',
+          duration:'7 jours'
+        }
+      };
+
+      const p = data[id] || {
+        title:'Projet',
+        images:[{src:'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600"><rect width="100%" height="100%" fill="%23f6f8fb"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="%230b6ef6" font-size="26">Visuel</text></svg>', alt:'Image demo'}],
+        brief:'Brief non disponible.',
+        solution:'Solution non renseignée.',
+        tools:'-',
+        duration:'-'
+      };
+
+      // build HTML
+      content.innerHTML = `
+        <h3 style="margin-top:0">${escapeHtml(p.title)}</h3>
+        <div class="media" id="modal-media">
+          <img src="${p.images[0].src}" alt="${escapeHtml(p.images[0].alt)}" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+          <div style="flex:1;min-width:220px">
+            <strong>Brief</strong>
+            <p class="muted">${escapeHtml(p.brief)}</p>
+            <strong>Solution</strong>
+            <p class="muted">${escapeHtml(p.solution)}</p>
+            <strong>Outils</strong>
+            <p class="muted">${escapeHtml(p.tools)} • Durée : ${escapeHtml(p.duration)}</p>
+            <div style="margin-top:10px">
+              <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~yourprofile" target="_blank" rel="noopener">Demander un devis</a>
+              <a class="btn btn-ghost" href="#contact" style="margin-left:8px">Me contacter</a>
+            </div>
+          </div>
+          <div style="min-width:200px;flex-basis:320px">
+            <div class="carousel">
+              ${p.images.map((im,i)=>`<img src="${im.src}" alt="${escapeHtml(im.alt)}" data-i="${i}" onclick="selectModalImage(this)">`).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+      overlay.classList.add('show');
+      overlay.setAttribute('aria-hidden','false');
+    }
+
+    function closeModal(){
+      const overlay = document.getElementById('overlay');
+      overlay.classList.remove('show');
+      overlay.setAttribute('aria-hidden','true');
+      document.getElementById('modal-content').innerHTML = '';
+    }
+
+    function selectModalImage(img){
+      const main = document.querySelector('#modal-media img');
+      if(main) main.src = img.src;
+    }
+
+    // Simple escape to prevent injections if you later plug user data
+    function escapeHtml(str){ return String(str).replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s])); }
+
+    // Contact form (demo — replace by your backend / email service)
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      // Basic validation
+      if(!name || !email || !message){ alert('Merci de remplir tous les champs.'); return; }
+      // Here you can send data to your endpoint (fetch POST) or integrate email service
+      alert('Merci ! Votre demande a été reçue — je vous réponds rapidement (demo).');
+      document.getElementById('contact-form').reset();
+    }
+
+    // Share button (navigator.share fallback)
+    document.getElementById('shareBtn').addEventListener('click', async ()=>{
+      const shareData = {title:document.title,text:'Découvrez mon portfolio de design graphique',url:location.href};
+      try{
+        if(navigator.share){ await navigator.share(shareData); }
+        else { prompt('Copiez ce lien pour le partager :', location.href); }
+      }catch(err){ console.log('share canceled', err); }
+    });
+
+    // Accessibility: close modal on ESC & overlay click
+    document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeModal(); });
+    document.getElementById('overlay').addEventListener('click', (e)=>{ if(e.target.id === 'overlay') closeModal(); });
+
+    // Lazy-load handling for images with data-src (if you choose to use)
+    (function(){
+      const imgs = document.querySelectorAll('img[loading="lazy"]');
+      const io = new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            const img = entry.target;
+            // If you used data-src for deferred src, swap here (demo uses src already)
+            if(img.dataset.src){ img.src = img.dataset.src; img.removeAttribute('data-src'); }
+            // Set meaningful alt if missing: use data-alt attribute
+            if(!img.getAttribute('alt') && img.dataset.alt) img.alt = img.dataset.alt;
+            io.unobserve(img);
+          }
+        });
+      }, {rootMargin:'200px 0px'});
+      imgs.forEach(i=>io.observe(i));
+    })();
+
+    // Google Analytics placeholder - replace G-XXXXXXX with your ID
+    // <!-- Google tag (gtag.js) -->
+    (function(){
+      /* Uncomment and replace measurement id when ready:
+      (function(){
+        var gtagScript = document.createElement('script');
+        gtagScript.async = true;
+        gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX';
+        document.head.appendChild(gtagScript);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXX');
+      })();
+      */
+    })();
+  </script>
+</body>
+</html>
